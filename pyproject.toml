@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "todo-cli"
+version = "0.1.0"
+description = "Simple CLI todo manager"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Somtoszn"}]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+todo = "todo:main"
+
+[project.optional-dependencies]
+dev = ["pytest", "black", "ruff"]
