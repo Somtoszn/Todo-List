@@ -6,8 +6,8 @@ A simple command-line task manager written in Python.
 
 ```bash
 # Clone and install
-git clone https://github.com/Somtoszn/python-todo-cli
-cd python-todo-cli
+git clone https://github.com/Somtoszn/Todo-List
+cd Todo-List
 pip install -e .
 ```
 
